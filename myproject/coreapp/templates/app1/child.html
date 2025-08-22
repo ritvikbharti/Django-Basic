@@ -1,0 +1,16 @@
+{%extends 'app1/parent.html'%}
+{%block content%}
+
+<h1>Child Page</h1>
+<p>Name : {{username}}</p>
+<p>Passowrd: {{password}}</p>
+{% for i in mylist %}
+    {{i}}
+{% endfor %}
+
+{%if otp %}
+    {{otp}}
+{%else%}
+    <p>Otp DoesNot exist</p>
+{%endif%}
+{%endblock%}
