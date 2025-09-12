@@ -1,0 +1,14 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Announcements for Day {{ day_id }}</title>
+</head>
+<body>
+    <h1>Announcements for Day {{ day_id }}</h1>
+    <ul>
+        {% for ann in announcements %}
+            <li>{{ ann }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
