@@ -1,0 +1,13 @@
+{% extends 'app1/parent.html' %}
+{% block content %}
+<h2>Add Comment Page</h2>
+
+<ul>
+{% for c in comments %}
+    <li>{{ c.id }} - {{ c.text }}</li>
+{% empty %}
+    <li>No comments available</li>
+{% endfor %}
+</ul>
+
+{% endblock %}
