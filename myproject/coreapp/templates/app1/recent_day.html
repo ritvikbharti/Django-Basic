@@ -1,0 +1,21 @@
+{% extends "app1/parent.html" %}
+
+{% block content %}
+  <h2>Announcements for Day {{ day_id }}</h2>
+
+  {% if announcements %}
+    <ul>
+      {% for announcement in announcements %}
+        <li 
+          {% if isurgent %} 
+            style="color: red; font-weight: bold;" 
+          {% endif %}
+        >
+          {{ announcement }}
+        </li>
+      {% endfor %}
+    </ul>
+  {% else %}
+    <p>No announcements for this day.</p>
+  {% endif %}
+{% endblock %}
